@@ -1,0 +1,175 @@
+import type { ResumeData } from '@/types'
+
+export const resume: ResumeData = {
+  name: 'Royston D',
+  title: 'AI/ML Engineer & Team Lead',
+  subtitles: [
+    'AI/ML Engineer',
+    'Full-Stack Developer',
+    'Team Lead',
+    'Product Engineering Lead',
+    'LLM Integration Specialist',
+  ],
+  location: 'Madurai, Tamil Nadu, India',
+  email: 'roystondavid349@gmail.com',
+  phone: '+918838524693',
+  summary:
+    'Innovative AI/ML Engineer and Technical Lead with 2+ years of experience building and deploying intelligent, AI-powered enterprise applications. Specialized in integrating Large Language Models (LLMs), Machine Learning pipelines, and NLP systems into production-grade full-stack applications. Expert in leveraging AI to create adaptive learning systems, intelligent automation, and predictive analytics platforms. Proven track record of architecting scalable multi-tenant SaaS solutions powered by AI/ML with strong foundation in React.js, Node.js, NestJS, and modern cloud infrastructure.',
+  skills: [
+    {
+      category: 'AI/ML & Data Science',
+      icon: 'brain',
+      skills: [
+        'Large Language Models',
+        'Prompt Engineering',
+        'NLP',
+        'Sentiment Analysis',
+        'Text Classification',
+        'Semantic Search',
+        'Predictive Analytics',
+        'Recommendation Engines',
+        'Adaptive Learning',
+        'Model Fine-tuning',
+      ],
+    },
+    {
+      category: 'Frontend',
+      icon: 'layout',
+      skills: [
+        'React.js',
+        'TypeScript',
+        'Remix.js',
+        'Tailwind CSS',
+        'HTML5/CSS3',
+        'State Management',
+        'Responsive Design',
+      ],
+    },
+    {
+      category: 'Backend',
+      icon: 'server',
+      skills: [
+        'Node.js',
+        'NestJS',
+        'Express.js',
+        'RESTful APIs',
+        'GraphQL',
+        'Microservices',
+        'Apache Kafka',
+      ],
+    },
+    {
+      category: 'Database & Cloud',
+      icon: 'database',
+      skills: [
+        'MongoDB',
+        'Redis',
+        'SQL',
+        'Vector Databases',
+        'AWS S3',
+        'Docker',
+        'CI/CD',
+        'Google AI Platform',
+        'Vertex AI',
+      ],
+    },
+  ],
+  experience: [
+    {
+      title: 'Team Lead - Product Engineering',
+      company: 'Skillmine Technology',
+      period: 'April 2025 - Present',
+      location: 'Tamil Nadu, India',
+      highlights: [
+        'Lead development of AI-powered multi-tenant LMS leveraging LLM for personalized learning experiences and intelligent content generation',
+        'Design multi-tenant AI configuration system supporting per-tenant LLM models with customizable temperature, top-p, and context window settings',
+        'Implement NLP-powered features including semantic search, automated content tagging, and intelligent assessment generation',
+        'Develop AI-driven analytics dashboards providing real-time insights into learning patterns, skill progression, and performance predictions',
+        'Mentor team members on AI/ML integration patterns, prompt engineering, and responsible AI development',
+      ],
+    },
+    {
+      title: 'Junior Software Developer',
+      company: 'Skillmine Technology',
+      period: 'July 2024 - April 2025',
+      location: 'Tamil Nadu, India',
+      highlights: [
+        'Developed and maintained full-stack applications using React.js, Remix.js, Node.js, and MongoDB',
+        'Implemented real-time features using Apache Kafka and Redis for messaging and caching layers',
+        'Integrated AI/ML capabilities into web applications, including predictive analytics and intelligent automation features',
+        'Optimized database queries and API performance, reducing response times by 40%',
+      ],
+    },
+    {
+      title: 'Software Developer Trainee',
+      company: 'Skillmine Technology',
+      period: 'December 2023 - June 2024',
+      location: 'Tamil Nadu, India',
+      highlights: [
+        'Built responsive frontend interfaces using React.js with focus on user experience and accessibility',
+        'Developed RESTful APIs using Node.js and Express.js with proper error handling and validation',
+        'Learned and applied software engineering principles including SOLID, design patterns, and clean code practices',
+        'Collaborated with senior developers on feature development and bug fixes',
+      ],
+    },
+  ],
+  projects: [
+    {
+      name: 'Skillzen',
+      role: 'AI/ML Lead & Full-Stack Developer',
+      techStack: ['LLM', 'React.js', 'TypeScript', 'Node.js', 'NestJS', 'MongoDB', 'Apache Kafka', 'Redis'],
+      description:
+        'Led AI/ML development for Skillzen, an intelligent multi-tenant LMS that leverages advanced machine learning and large language models to deliver personalized, adaptive learning experiences at enterprise scale. The platform uses AI to automate content creation, predict learner outcomes, recommend optimal learning paths, and provide real-time insights to educators and administrators.',
+      featured: true,
+    },
+  ],
+  education: [
+    {
+      degree: 'Master of Computer Applications (MCA)',
+      institution: 'Thiagarajar College of Engineering, Tamil Nadu',
+      period: 'October 2022 - May 2024',
+      focus: 'Artificial Intelligence, Machine Learning, Deep Learning, Data Science',
+      coursework: [
+        'Neural Networks',
+        'Natural Language Processing',
+        'Data Mining',
+        'Statistical Learning',
+        'Computer Vision',
+        'Algorithms',
+        'Database Management Systems',
+        'Software Engineering',
+      ],
+    },
+    {
+      degree: 'Bachelor of Science (B.Sc.) - Mathematics',
+      institution: 'The American College, Madurai',
+      period: 'June 2019 - July 2022',
+      focus: 'Statistics, Probability Theory, Linear Algebra, Calculus',
+    },
+  ],
+  certifications: [
+    { provider: 'edX', name: 'AI for Everyone: Master the Basics' },
+    { provider: 'edX', name: 'Python Basics for Data Science' },
+    { provider: 'Google Cloud', name: 'Machine Learning Fundamentals' },
+    { provider: 'Coursera', name: 'Deep Learning Specialization (In Progress)' },
+    { provider: 'Walmart USA', name: 'Advanced Software Engineering Job Simulation' },
+    { provider: 'HackerRank', name: 'SQL & Java' },
+  ],
+  socialLinks: [
+    { label: 'Email', url: 'mailto:roystondavid349@gmail.com', icon: 'email' },
+    { label: 'Phone', url: 'tel:+918838524693', icon: 'phone' },
+    { label: 'LinkedIn', url: 'https://linkedin.com/in/royston-d', icon: 'linkedin' },
+    { label: 'GitHub', url: 'https://github.com/royston-d', icon: 'github' },
+    { label: 'Location', url: '#', icon: 'location' },
+  ],
+}
+
+export const navItems = [
+  { label: 'Home', href: 'hero' },
+  { label: 'About', href: 'about' },
+  { label: 'Skills', href: 'skills' },
+  { label: 'Experience', href: 'experience' },
+  { label: 'Projects', href: 'projects' },
+  { label: 'Education', href: 'education' },
+  { label: 'Contact', href: 'contact' },
+]
